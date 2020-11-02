@@ -1,7 +1,7 @@
 *Accelerate/Decelerate on pedal input
 *Shift gear on engine speed
 *Shift gear on lever position
-*Report function status/problems
+*Report function status/problems (missing node, signal etc.)
 *Provide engine speed to be displayed to user
 *Provide fuel consumption to user
 *Provide actual gear to user
