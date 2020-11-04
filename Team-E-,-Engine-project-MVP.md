@@ -13,10 +13,10 @@
 ### 11. Report function status/problems (node supervision, missing signals etc.)
 
 # Solution realization
-### 1. Two nodes inputHandler and engine control
+### 1. Two can nodes inputHandler and engine control
 -----------------------------------------------------------------------------------------
-### 2. Three nodes additional gearbox node
-### 3. Four nodes additional display node
+### 2. Three can nodes additional gearbox node
+### 3. Four can nodes additional node to display data to user
 
 
 
